@@ -4,7 +4,7 @@ A real-time vehicle monitoring dashboard built with *FastAPI* and *Vanilla JavaS
 
 
 
-![Dashboard Preview](screenshot.png)
+![Dashboard Preview](dashboard-preview.png)
 
 
 
