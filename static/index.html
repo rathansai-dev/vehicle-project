@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Monitering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Vehicle Telemetry Dashboard</h1>
+        <div class="cards">
+            <div class="card">
+                <h3>Speed</h3> <span id="speed">0</span>kmph
+                <div class="bar-bg">
+                    <div id="speed-bar" class="bar-fill"></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>RPM</h3> <span id="rpm">0</span>
+                <div class="bar-bg">
+                    <div id="rpm-bar" class="bar-fill"></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Fuel</h3> <span id="fuel">0</span>%
+                <div class="bar-bg">
+                    <div id="fuel-bar" class="bar-fill fuel"></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Temperature</h3> <span id="temperature">0</span>°C
+                <div class="bar-bg">
+                    <div id="temp-bar" class="bar-fill temp"></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Battery</h3> <span id="battery">0</span>%
+                <div class="bar-bg">
+                    <div id="battery-bar" class="bar-fill battery"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
